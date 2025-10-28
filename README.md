@@ -99,13 +99,3 @@ USDC/USDT arbitrage bot that:
 ## License
 
 MIT
-
-## Contributing
-
-Contributions welcome! Please open an issue or PR.
-
-## Support
-
-For issues or questions:
-- GitHub Issues: [yourusername/atlas/issues](https://github.com/yourusername/atlas/issues)
-- Titan Protocol: [titan.exchange](https://titan.exchange)
