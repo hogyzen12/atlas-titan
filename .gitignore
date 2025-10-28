@@ -1,0 +1,17 @@
+# Build artifacts
+target/
+**/target/
+hermes/
+
+# Environment files
+.env
+**/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
